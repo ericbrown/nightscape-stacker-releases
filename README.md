@@ -1,27 +1,10 @@
-# Nightscape Stacker — Releases
+# NightScape Stacker is now NightScape Lab
 
-This repository hosts the public release artifacts for [Nightscape Stacker](https://nightscapestacker.com), a desktop application for stacking and processing nightscape astrophotography images.
+I rebuilt NightScape Stacker as [NightScape Lab](https://nightscapelab.com), a desktop app for macOS, Windows & Linux that stacks and edits nightscapes in one app. This page only has the old NightScape Stacker builds, and I don't update them anymore.
 
-The source code is maintained in a private repository. Releases are published here automatically by CI on every build.
+- [Download NightScape Lab](https://nightscapelab.com/download/)
+- [See what it costs](https://nightscapelab.com/pricing/): $129 once, with a 30-day money-back guarantee. There's no subscription and no trial.
+- [Check what it runs on](https://nightscapelab.com/faq/): macOS 14 or newer on Apple Silicon, 64-bit Windows 10 or 11, and 64-bit Linux.
+- [Read the release notes](https://nightscapelab.com/release-notes/)
 
----
-
-## Download
-
-| Platform | Download |
-|---|---|
-| macOS (Apple Silicon) | [nightscape-stacker-mac-arm.dmg](https://github.com/ericbrown/nightscape-stacker-releases/releases/latest/download/nightscape-stacker-mac-arm.dmg) |
-| macOS (Intel) | [nightscape-stacker-mac-intel.dmg](https://github.com/ericbrown/nightscape-stacker-releases/releases/latest/download/nightscape-stacker-mac-intel.dmg) |
-| Windows | [nightscape-stacker-windows.exe](https://github.com/ericbrown/nightscape-stacker-releases/releases/latest/download/nightscape-stacker-windows.exe) |
-| Linux (AppImage) | [nightscape-stacker-linux.AppImage](https://github.com/ericbrown/nightscape-stacker-releases/releases/latest/download/nightscape-stacker-linux.AppImage) |
-| Linux (deb) | [nightscape-stacker-linux.deb](https://github.com/ericbrown/nightscape-stacker-releases/releases/latest/download/nightscape-stacker-linux.deb) |
-
-For the latest release notes, see the [Releases page](https://github.com/ericbrown/nightscape-stacker-releases/releases).
-
----
-
-## About Nightscape Stacker
-
-Nightscape Stacker is a desktop tool built for landscape astrophotographers. It combines multiple exposures into a single clean image — reducing noise, preserving foreground sharpness, and removing gradients and stars — without requiring any command-line tools or technical setup.
-
-Learn more at [nightscapestacker.com](https://nightscapestacker.com).
+If you need help, email me at eric@nightscapelab.com.
